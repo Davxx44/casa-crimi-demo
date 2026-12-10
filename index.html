@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Crimi — Cocina italiana · Madrid, Salamanca</title>
+<meta name="description" content="Casa Crimi, restaurante italiano en el Paseo del Marqués de Zafra 44, Madrid (Salamanca). Pasta fresca, pizza, focaccia y postres. Siéntete como en casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=75&auto=format&fit=crop">
+<style>
+:root{--crema:#f6efe0;--papel:#efe4cc;--albahaca:#24462f;--albahaca2:#183623;--tomate:#c8412b;--terra:#a2442a;--tinta:#241c16;--pistacho:#a9b97a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:17px}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1180px,91vw);margin:auto}
+.disp{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.mano{font-family:Caveat,cursive;font-weight:600}
+.gingham{background-color:#fff;background-image:linear-gradient(90deg,rgba(200,65,43,.28) 50%,transparent 50%),linear-gradient(rgba(200,65,43,.28) 50%,transparent 50%);background-size:28px 28px}
+/* top bar */
+.top{background:var(--albahaca);color:var(--crema);font-size:.84rem;text-align:center;padding:8px 12px;letter-spacing:.04em}
+.top b{color:var(--pistacho)}
+header{position:sticky;top:0;z-index:40;background:var(--crema);border-bottom:2px solid var(--tinta)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font-family:"DM Serif Display";font-size:1.9rem;text-decoration:none;line-height:1;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--tomate);color:var(--crema);font-style:normal;display:grid;place-items:center;font-size:1.1rem}
+nav{display:flex;gap:26px;align-items:center;font-weight:500}
+nav a{text-decoration:none}nav a:hover{color:var(--tomate)}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:13px 24px;background:var(--tomate);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta);transition:.18s}
+.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--tinta)}
+.btn.alt{background:var(--crema);color:var(--tinta)}
+.btn.verde{background:var(--albahaca);}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 112px);border-bottom:2px solid var(--tinta)}
+.hero-t{padding:60px 5vw 60px max(4vw,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center;background:var(--crema)}
+.hero-t .mano{font-size:1.9rem;color:var(--tomate);transform:rotate(-2deg);display:inline-block}
+.hero h1{font-family:"DM Serif Display";font-weight:400;font-size:clamp(3.3rem,7.2vw,6.8rem);line-height:.92;margin:6px 0 22px}
+.hero h1 em{color:var(--tomate)}
+.hero p{max-width:480px;font-size:1.12rem}
+.hero .ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:30px}
+.hero-i{position:relative;overflow:hidden;background:var(--albahaca)}
+.hero-i img{width:100%;height:100%;object-fit:cover}
+.sello{position:absolute;left:28px;bottom:36px;width:132px;height:132px;border-radius:50%;background:var(--pistacho);border:2px solid var(--tinta);display:grid;place-items:center;text-align:center;font-family:"DM Serif Display";line-height:1.05;transform:rotate(-12deg);font-size:1.05rem;padding:14px}
+.sello b{display:block;font-size:1.6rem;white-space:nowrap;color:var(--albahaca2)}
+/* banda */
+.banda{background:var(--tomate);color:#fff;overflow:hidden;white-space:nowrap;border-bottom:2px solid var(--tinta)}
+.banda div{display:inline-block;padding:12px 0;animation:mq 34s linear infinite;font-family:"DM Serif Display";font-size:1.25rem}
+.banda span{margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0}
+h2{font-family:"DM Serif Display";font-weight:400;font-size:clamp(2.4rem,5vw,4rem);line-height:1;margin-bottom:18px}
+h2 em{color:var(--tomate)}
+/* casa */
+.casa{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.casa .col2{position:relative}
+.polaroid{background:#fff;padding:12px 12px 46px;border:2px solid var(--tinta);box-shadow:6px 6px 0 var(--tinta);transform:rotate(2.5deg);max-width:420px;margin-left:auto}
+.polaroid img{aspect-ratio:1;object-fit:cover;width:100%}
+.polaroid span{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:Caveat;font-size:1.5rem}
+.polaroid.p2{position:absolute;left:0;bottom:-50px;width:200px;transform:rotate(-6deg);padding:8px 8px 30px}
+.casa p{margin-bottom:14px;font-size:1.08rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.pills span{border:2px solid var(--tinta);padding:5px 14px;border-radius:99px;background:var(--papel);font-weight:500;font-size:.9rem}
+/* carta */
+.carta{background:var(--albahaca);color:var(--crema);border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta)}
+.carta h2 em{color:var(--pistacho)}
+.carta-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.carta-head p{max-width:420px;opacity:.85}
+.cuaderno{background:var(--crema);color:var(--tinta);border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--albahaca2);display:grid;grid-template-columns:1fr 1fr;position:relative}
+.cuaderno::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px dashed var(--tinta);opacity:.35}
+.pag{padding:40px 44px}
+.pag h3{font-family:"DM Serif Display";font-weight:400;font-size:2rem;color:var(--tomate);display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 10px}
+.pag h3 small{font-family:Caveat;font-size:1.3rem;color:var(--tinta);opacity:.7}
+.pag h3:not(:first-child){margin-top:32px}
+.pag li{list-style:none;padding:8px 0;display:grid;grid-template-columns:1fr auto;gap:2px 12px;border-bottom:1px dotted rgba(36,28,22,.35)}
+.pag li b{font-weight:700}
+.pag li em{grid-column:1;font-style:normal;font-size:.88rem;opacity:.7}
+.pag li .p{grid-row:1;grid-column:2;font-family:"DM Serif Display";font-size:1.2rem;white-space:nowrap}
+.pag li .p.q{font-family:Caveat;font-size:1.2rem;color:var(--tomate)}
+.nota{margin-top:22px;font-size:.84rem;opacity:.75}
+.carta .aprox{margin-top:26px;font-size:.84rem;opacity:.75}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:2px solid var(--tinta)}
+.gal div{aspect-ratio:1/1.1;overflow:hidden;border-right:2px solid var(--tinta);position:relative}
+.gal div:last-child{border-right:0}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal div:hover img{transform:scale(1.07)}
+.gal span{position:absolute;left:10px;bottom:10px;background:var(--crema);border:2px solid var(--tinta);padding:3px 12px;font-family:"DM Serif Display";font-size:1.05rem}
+/* servicios */
+.serv{background:var(--papel)}
+.serv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px}
+.card{background:var(--crema);border:2px solid var(--tinta);padding:24px;box-shadow:5px 5px 0 var(--tinta)}
+.card .em{font-size:2rem}
+.card h3{font-family:"DM Serif Display";font-weight:400;font-size:1.4rem;margin:8px 0 6px}
+.card p{font-size:.95rem}
+/* visitas */
+.visita{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.ficha{background:var(--crema);border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--tomate);padding:34px}
+.ficha h3{font-family:"DM Serif Display";font-weight:400;font-size:1.5rem;color:var(--tomate);margin:18px 0 6px}
+.ficha h3:first-child{margin-top:0}
+.ficha table{width:100%;border-collapse:collapse}
+.ficha td{padding:6px 0;border-bottom:1px dotted rgba(36,28,22,.35)}.ficha td:last-child{text-align:right;font-weight:700}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--albahaca)}
+footer{background:var(--tinta);color:var(--crema);padding:28px 0;font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mcta{display:none}
+.rv{opacity:0;transform:translateY(24px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:920px){
+ nav a:not(.btn){display:none}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-t{padding:44px 5vw}
+ .hero-i{height:380px}.sello{left:auto;right:16px;bottom:16px;width:110px;height:110px}
+ section{padding:70px 0}
+ .casa,.visita{grid-template-columns:1fr;gap:56px}
+ .polaroid{margin:auto}
+ .cuaderno{grid-template-columns:1fr}.cuaderno::before{display:none}.pag{padding:30px 22px}
+ .gal{grid-template-columns:1fr 1fr}.gal div:nth-child(2){border-right:0}.gal div:nth-child(-n+2){border-bottom:2px solid var(--tinta)}
+ .serv-grid{grid-template-columns:1fr 1fr}
+ .mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;gap:10px;padding:10px;background:var(--crema);border-top:2px solid var(--tinta)}
+ .mcta a{flex:1;justify-content:center;padding:12px}
+ footer{padding-bottom:84px}
+}
+@media(max-width:560px){.serv-grid{grid-template-columns:1fr}.top{font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){.banda div{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top">Paseo del Marqués de Zafra 44 · Madrid <b>·</b> Pasta fresca, pizza y focaccia <b>·</b> Para llevar y a domicilio</div>
+<header><div class="wrap">
+ <a class="logo" href="#"><i>C</i>Casa Crimi</a>
+ <nav><a href="#casa">La casa</a><a href="#carta">La carta</a><a href="#visita">Visítanos</a><a class="btn" href="https://casacrimi.eatbu.com/?lang=es" target="_blank" rel="noopener">Reservar</a></nav>
+</div></header>
+
+<section class="hero" style="padding:0">
+ <div class="hero-t">
+  <span class="mano">¡Bienvenidos a casa!</span>
+  <h1>Pasta <em>fresca</em>,<br>masa con<br>paciencia.</h1>
+  <p>Cocina italiana auténtica en el barrio de Salamanca. Pasta fresca, pizza, focaccia y postres, servidos como si comieras en la mesa de la nonna: <b>siéntete como en casa</b>.</p>
+  <div class="ctas"><a class="btn" href="https://casacrimi.eatbu.com/?lang=es" target="_blank" rel="noopener">Reservar mesa</a><a class="btn alt" href="#carta">Ver la carta</a></div>
+ </div>
+ <div class="hero-i"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=75&auto=format&fit=crop" alt="Tagliatelle con salsa en una sartén"><div class="sello"><div><b>20–30 €</b>por persona<br>aprox.</div></div></div>
+</section>
+<div class="banda" aria-hidden="true"><div><span>Burrata e anchoas</span>✦<span>Fusilloni affumicati alla birra</span>✦<span>Paccheri genovese</span>✦<span>Guancia stracotta al Barolo</span>✦<span>Margherita di bufala</span>✦<span>Pokerissimo</span>✦<span>Burrata e anchoas</span>✦<span>Fusilloni affumicati alla birra</span>✦<span>Paccheri genovese</span>✦<span>Guancia stracotta al Barolo</span>✦<span>Margherita di bufala</span>✦<span>Pokerissimo</span>✦</div></div>
+
+<section id="casa"><div class="wrap casa">
+ <div class="rv">
+  <span class="mano" style="font-size:1.6rem;color:var(--tomate)">la casa</span>
+  <h2>Un rincón de Italia en <em>Zafra</em></h2>
+  <p>En Casa Crimi la carta se lee como una bodega: los platos llevan nombre italiano y, en la carta, el año en que nacieron, igual que las añadas de un buen vino.</p>
+  <p>Un local pequeño y acogedor, con salas climatizadas y terraza en verano. Conviene reservar.</p>
+  <div class="pills"><span>Vegano</span><span>Vegetariano</span><span>Sin gluten</span><span>Sin lactosa</span><span>Terraza</span><span>Celebraciones privadas</span><span>Wifi gratis</span></div>
+ </div>
+ <div class="col2 rv">
+  <div class="polaroid"><img loading="lazy" src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=70&auto=format&fit=crop" alt="Pizza margherita"><span>pizza como en Nápoles</span></div>
+  <div class="polaroid p2"><img loading="lazy" src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=70&auto=format&fit=crop" alt="Tiramisú"><span style="font-size:1.1rem;bottom:2px">dolce</span></div>
+ </div>
+</div></section>
+
+<section class="carta" id="carta"><div class="wrap">
+ <div class="carta-head rv"><div><span class="mano" style="font-size:1.6rem;color:var(--pistacho)">la carta</span><h2>Antipasti, pasta <em>&amp; pizza</em></h2></div><p>Una selección de platos de la carta. Los precios son orientativos y la carta puede variar.</p></div>
+ <div class="cuaderno rv">
+  <div class="pag">
+   <h3>Antipasti <small>per cominciare</small></h3>
+   <ul>
+    <li><b>Tic Tac Toe</b><span class="p">15,90 €</span><em>Burrata y anchoas</em></li>
+    <li><b>Porchetta e carciofi</b><span class="p">13,90 €</span><em>Porchetta y alcachofas</em></li>
+    <li><b>Melanzane</b><span class="p">14,50 €</span><em>Berenjena con fondue</em></li>
+    <li><b>Carpaccio</b><span class="p">15,90 €</span></li>
+    <li><b>Tomino fondente</b><span class="p">13,50 €</span></li>
+    <li><b>Pokerissimo</b><span class="p">21,90 €</span><em>Tabla para compartir entre 2</em></li>
+   </ul>
+   <p class="nota">Terraza: suplemento del 10 %.</p>
+  </div>
+  <div class="pag">
+   <h3>Pasta <small>fresca</small></h3>
+   <ul>
+    <li><b>Fusilloni affumicati alla birra</b><span class="p">16,90 €</span></li>
+    <li><b>Paccheri genovese di Napoli e burrata</b><span class="p">18,50 €</span></li>
+    <li><b>Guancia stracotta al vino Barolo</b><span class="p">22,90 €</span></li>
+    <li><b>Gamberoni e prosecco</b><span class="p q">especialidad</span></li>
+   </ul>
+   <h3>Pizza <small>la masa</small></h3>
+   <ul>
+    <li><b>Margherita di bufala</b><span class="p">13,90 €</span></li>
+    <li><b>Euro '20</b><span class="p">17,90 €</span></li>
+   </ul>
+  </div>
+ </div>
+ <p class="aprox rv">Y además focaccia y postres de la casa. Pregunta por las sugerencias del día.</p>
+</div></section>
+
+<div class="gal">
+ <div><img loading="lazy" src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&q=70&auto=format&fit=crop" alt="Espaguetis en sartén"><span>Pasta</span></div>
+ <div><img loading="lazy" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=70&auto=format&fit=crop" alt="Pizza en porciones"><span>Pizza</span></div>
+ <div><img loading="lazy" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=70&auto=format&fit=crop" alt="Farfalle con tomate"><span>Verdura fresca</span></div>
+ <div><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=70&auto=format&fit=crop" alt="Interior de un restaurante luminoso"><span>La sala</span></div>
+</div>
+
+<section class="serv"><div class="wrap">
+ <span class="mano" style="font-size:1.6rem;color:var(--tomate)">a tu manera</span>
+ <h2>En la mesa, en casa o en <em>fiesta</em></h2>
+ <div class="serv-grid rv">
+  <div class="card"><div class="em">🍝</div><h3>En el local</h3><p>Salas climatizadas, wifi gratis y acceso sin barreras.</p></div>
+  <div class="card"><div class="em">☀️</div><h3>Terraza</h3><p>Para comer o cenar al aire libre (con suplemento del 10 % en carta).</p></div>
+  <div class="card"><div class="em">🛵</div><h3>Para llevar</h3><p>Pasta, pizza y focaccia para llevar o con entrega a domicilio.</p></div>
+  <div class="card"><div class="em">🥂</div><h3>Celebraciones</h3><p>Cumpleaños y celebraciones privadas. Pídenos presupuesto.</p></div>
+ </div>
+</div></section>
+
+<section id="visita"><div class="wrap visita">
+ <div class="ficha rv">
+  <h3>Dónde</h3><p>Paseo del Marqués de Zafra, 44<br>28028 Madrid · barrio de Salamanca</p>
+  <h3>Horario <small style="font-family:Karla;font-size:.8rem;color:var(--tinta);opacity:.7">(orientativo)</small></h3>
+  <table>
+   <tr><td>Martes</td><td>según el día · consultar</td></tr>
+   <tr><td>Miércoles y jueves</td><td>13:30–16:30 · 20:00–24:00</td></tr>
+   <tr><td>Viernes a domingo</td><td>13:30–17:00 · 20:00–24:00</td></tr>
+   <tr><td>Lunes</td><td>cerrado</td></tr>
+  </table>
+  <h3>Reservas</h3>
+  <p><a href="tel:+34912819252">+34 912 819 252</a><br><a href="mailto:casacrimi@outlook.es">casacrimi@outlook.es</a><br><a href="https://casacrimi.eatbu.com/?lang=es" target="_blank" rel="noopener">Reservar online →</a></p>
+  <p style="font-size:.85rem;opacity:.75;margin-top:14px">Efectivo, tarjeta, sin contacto y Apple Pay.</p>
+  <p style="margin-top:12px"><a href="https://www.instagram.com/casa.crimi/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/casacrimi/" target="_blank" rel="noopener">Facebook</a></p>
+ </div>
+ <div class="mapa rv"><iframe loading="lazy" title="Mapa de Casa Crimi" src="https://www.google.com/maps?q=Paseo+del+Marqu%C3%A9s+de+Zafra+44,+28028+Madrid&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap"><span><b>Casa Crimi</b> · Paseo del Marqués de Zafra 44, Madrid</span><span>Sitio de demostración no oficial · Demo realizada por <b>David Oliver</b></span></div></footer>
+<div class="mcta"><a class="btn alt" href="tel:+34912819252">Llamar</a><a class="btn" href="https://casacrimi.eatbu.com/?lang=es" target="_blank" rel="noopener">Reservar</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
